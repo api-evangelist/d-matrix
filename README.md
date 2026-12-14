@@ -72,6 +72,10 @@ d-Matrix builds ultra-low-latency, energy-efficient AI inference infrastructure 
 
 Everything profiled for d-Matrix is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/d-matrix/](https://apis.io/providers/d-matrix/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [d-Matrix API](https://apis.io/apis/d-matrix/d-matrix-api/) — Public API documentation is not available; the developer portal returns a WordPress site with no machine-readable spec.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
